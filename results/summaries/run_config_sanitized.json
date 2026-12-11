@@ -1,0 +1,78 @@
+{
+  "emb_standardized": false,
+  "surface_feature_cols": [
+    "chinese_char_count",
+    "mean_stroke_count",
+    "mean_word_frequency_NAER2019"
+  ],
+  "networks": [
+    "MD_netw",
+    "Lang_netw",
+    "DM_netw"
+  ],
+  "pca_variance_retained": 0.9,
+  "ridge_alpha_grid": [
+    0.001,
+    0.0013738237958832624,
+    0.0018873918221350976,
+    0.002592943797404667,
+    0.003562247890262444,
+    0.004893900918477494,
+    0.006723357536499335,
+    0.009236708571873866,
+    0.01268961003167922,
+    0.017433288221999882,
+    0.02395026619987486,
+    0.03290344562312668,
+    0.04520353656360243,
+    0.06210169418915616,
+    0.08531678524172806,
+    0.11721022975334805,
+    0.16102620275609392,
+    0.2212216291070448,
+    0.3039195382313198,
+    0.41753189365604004,
+    0.5736152510448681,
+    0.7880462815669912,
+    1.0826367338740541,
+    1.4873521072935119,
+    2.0433597178569416,
+    2.8072162039411754,
+    3.856620421163472,
+    5.298316906283707,
+    7.278953843983146,
+    10.0
+  ],
+  "outer_cv": "64-fold Leave-One-Pair-Out (matched AWP-NWP item pairs)",
+  "inner_cv_splits": 5,
+  "inner_cv_scoring": "neg_mean_absolute_error",
+  "min_layer": 1,
+  "models": {
+    "Llama-3.1-8B": {
+      "hf_id": "meta-llama/Llama-3.1-8B",
+      "n_layers": 32,
+      "hidden_dim": 4096
+    },
+    "Llama-3.3-70B-Instruct": {
+      "hf_id": "meta-llama/Llama-3.3-70B-Instruct",
+      "n_layers": 80,
+      "hidden_dim": 8192
+    },
+    "FoxBrain-70B": {
+      "hf_id": "FoxconnAI/Llama3.1-FoxBrain-70B",
+      "n_layers": 80,
+      "hidden_dim": 8192
+    },
+    "Qwen2.5-VL-3B-Instruct": {
+      "hf_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+      "n_layers": 36,
+      "hidden_dim": 2048
+    },
+    "Qwen3-32B": {
+      "hf_id": "Qwen/Qwen3-32B",
+      "n_layers": 64,
+      "hidden_dim": 5120
+    }
+  },
+  "random_seed": 42
+}
