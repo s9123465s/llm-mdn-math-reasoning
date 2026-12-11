@@ -1,0 +1,13 @@
+﻿Analysis,r_or_partial_r,df,Unadj_P,Note
+Primary: MDN vs Efficiency | Cond + Set,-0.2621574478504315,124,0.0030226132180053,
+Primary: LN vs Efficiency | Cond + Set,0.1710760819795194,124,0.0554503251461277,
+Primary: DMN vs Efficiency | Cond + Set,0.1070108099346,124,0.2330064486317097,
+MDN vs Out-of-scanner RT (all trials) | Cond + Set,0.3274684269796126,124,0.0001818827243622,
+MDN vs Out-of-scanner Correct RT | Cond + Set,0.3253240716624107,124,0.0002016054963066,
+MDN vs Out-of-scanner ACC | Cond + Set,-0.1171476028758477,124,0.1914246298425015,
+MDN vs Efficiency | Cond + Set + Sentence length,-0.2332647022369118,123,0.0088447417739496,
+MDN vs Efficiency (Rank-based partial r) | Cond + Set,-0.1673005503049069,124,0.0611447043571237,
+MDN vs Efficiency (excluding lowest-efficiency item),-0.1671957070834873,123,0.0623685898351501,Excluded: 哥哥的錢比弟弟多 8 元，弟弟...
+MDN vs Efficiency (LOIO min r / max p),-0.2824029159010602,123,0.0623685898351501,"r range [-0.282, -0.167]"
+MDN vs Efficiency within AWP | Set,-0.3265643435751088,61,0.0089972465143403,
+MDN vs Efficiency within NWP | Set,-0.1451114427508886,61,0.2564840892558245,"AWP vs NWP Fisher z = -1.065, p = 0.287"

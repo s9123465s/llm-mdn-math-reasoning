@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use the code or de-identified data from this repository, please cite the accompanying manuscript and this repository."
+title: "From Sentence Comprehension to Problem Solving: LLM Representations Predict Human Multiple-Demand Network Responses"
+type: software
+authors:
+  - family-names: "Cho"
+    given-names: "Yi-Cheng"
+    affiliation: "Department of Psychology, National Chengchi University, Taipei, Taiwan"
+  - family-names: "Hsu"
+    given-names: "Ming-Chien"
+    affiliation: "Hon Hai Research Institute, Taipei City, Taiwan"
+  - family-names: "Ng"
+    given-names: "Chan-Tat"
+    affiliation: "Department of Psychology, National Chengchi University, Taipei, Taiwan"
+  - family-names: "Liu"
+    given-names: "Shen-Hsuan"
+    affiliation: "Hon Hai Research Institute, Taipei City, Taiwan"
+  - family-names: "Lin"
+    given-names: "Yi-Rong"
+    affiliation: "Hon Hai Research Institute, Taipei City, Taiwan"
+  - family-names: "Yang"
+    given-names: "Kai-Lin"
+    affiliation: "Hon Hai Research Institute, Taipei City, Taiwan"
+  - family-names: "Jan"
+    given-names: "Nien-Yi"
+    affiliation: "Hon Hai Research Institute, Taipei City, Taiwan"
+  - family-names: "Chen"
+    given-names: "Xin-Yu"
+    affiliation: "Department of Psychology, National Chengchi University, Taipei, Taiwan"
+  - family-names: "Li"
+    given-names: "Yung-Hui"
+    affiliation: "Hon Hai Research Institute, Taipei City, Taiwan"
+  - family-names: "Chang"
+    given-names: "Ting-Ting"
+    email: "ttchang@nccu.edu.tw"
+    affiliation: "Department of Psychology; Research Center for Mind, Brain, and Learning, National Chengchi University, Taipei, Taiwan"
+version: "1.0.0"
+date-released: "2026-12-11"
+# repository-code: "https://github.com/YOUR_USERNAME/llm-mdn-math-reasoning"
+license: MIT
+keywords:
+  - large language models
+  - fMRI encoding models
+  - multiple-demand network
+  - mathematical reasoning
+  - arithmetic word problems

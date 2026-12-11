@@ -1,0 +1,6 @@
+﻿Model,HuggingFace_ID,Parameters,Transformer_Layers,Hidden_Size,Max_Tokens,Pooling
+Llama-3.1-8B,meta-llama/Llama-3.1-8B,8B,32,4096,50,Attention-mask mean pooling (text-only)
+Llama-3.3-70B-Instruct,meta-llama/Llama-3.3-70B-Instruct,70B,80,8192,50,Attention-mask mean pooling (text-only)
+FoxBrain-70B,FoxconnAI/Llama3.1-FoxBrain-70B,70B,80,8192,50,Attention-mask mean pooling (text-only)
+Qwen2.5-VL-3B-Instruct,Qwen/Qwen2.5-VL-3B-Instruct,3B,36,2048,50,Attention-mask mean pooling (language backbone only; no visual inputs)
+Qwen3-32B,Qwen/Qwen3-32B,32B,64,5120,50,Attention-mask mean pooling (text-only)

@@ -1,0 +1,11 @@
+# Core dependencies for Tier 1 (Fast Mode: reproduction & plotting, CPU only)
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+
+# Optional dependencies for Tier 2 (Full Mode: raw LLM embedding extraction on GPU)
+# torch>=2.1.0
+# transformers>=4.49.0
+# accelerate>=0.30.0
