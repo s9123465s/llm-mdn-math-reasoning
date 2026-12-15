@@ -13,7 +13,7 @@ PANEL_SIZE_PX  <- list(
   c = c(width = 480,  height = 460),
   d = c(width = 480,  height = 460)
 )
-TEXT_SCALE <- 1.15
+TEXT_SCALE <- 1.2
 BASE_PT    <- 11
 
 NETWORK_LEVELS  <- c("MDN", "DMN", "LN")
@@ -70,13 +70,13 @@ net_long <- bind_rows(
   ),
   net_df %>% transmute(
     network, y = y_sb, x = sb_r, xmin = NA_real_, xmax = NA_real_,
-    metric = "Spearman\u2013Brown corrected ceiling",
+    metric = "Spearman\u2013Brown corrected reliability",
     lbl = paste0("SB = ", fmt(sb_r)),
     lbl_x = sb_r + 0.014
   )
 ) %>%
   mutate(
-    metric = factor(metric, levels = c("Raw split-half r (95% interval)", "Spearman\u2013Brown corrected ceiling")),
+    metric = factor(metric, levels = c("Raw split-half r (95% interval)", "Spearman\u2013Brown corrected reliability")),
     fill_col = ifelse(metric == "Raw split-half r (95% interval)", as.character(network), "open")
   )
 
@@ -98,7 +98,7 @@ pa <- ggplot(net_long, aes(x = x, y = y)) +
     hjust = 0, size = pt(0.80), fontface = "bold", show.legend = FALSE
   ) +
   geom_text(
-    data = ~ filter(.x, metric == "Spearman\u2013Brown corrected ceiling"),
+    data = ~ filter(.x, metric == "Spearman\u2013Brown corrected reliability"),
     aes(x = lbl_x, label = lbl),
     hjust = 0, size = pt(0.76), colour = INK2, show.legend = FALSE
   ) +
@@ -108,7 +108,7 @@ pa <- ggplot(net_long, aes(x = x, y = y)) +
   scale_fill_manual(values = c(NETWORK_COLOURS, open = SURFACE), guide = "none") +
   scale_shape_manual(
     name = NULL,
-    values = c("Raw split-half r (95% interval)" = 23, "Spearman\u2013Brown corrected ceiling" = 23),
+    values = c("Raw split-half r (95% interval)" = 23, "Spearman\u2013Brown corrected reliability" = 23),
     guide = guide_legend(
       override.aes = list(colour = INK2, fill = c(INK2, SURFACE), size = 3.5, stroke = 0.9)
     )
