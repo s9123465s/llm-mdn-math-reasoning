@@ -1,4 +1,4 @@
-# From Sentence Comprehension to Problem Solving: LLM Representations Predict Human Multiple-Demand Network Responses
+# Beyond Language Comprehension: Large Language Model Representations Predict Multiple-Demand Network Responses during Problem Solving
 
 **Code & De-Identified Data Repository**
 
